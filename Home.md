@@ -9,29 +9,26 @@ Welcome to the CodeWars wiki!
 
 
 ## Compiled Languages
-| C | C++ | C# | Clojure | Coq | CommonLisp | Elm | F# | Go | Kotlin | Lean | Lua |
-|---|-----|----|---------|-----|------------|-----|----|----|--------|------|-----|
+| C | C++ | C# | Clojure | CommonLisp | Elm | F# | Go | Kotlin |
+|---|-----|----|---------|------------|-----|----|----|--------|
 
-| Nim | Perl | PHP | Rust | R | Scala | Shell | Swift |
-|-----|------|-----|------|---|-------|-------|-------|
+| Nim | Python | Rust | Scala | Swift |
+|-----|--------|------|-------|-------|
 
 ## Scripting Languages
-| Clojure | CoffeeScript | Coq | CommonLisp | Elm | F# | Go | JavaScript | Kotlin | Lean | Lua |
-|---------|--------------|-----|------------|-----|----|----|------------|--------|------|-----|
+| Bash | CoffeeScript | JavaScript | Ksh | Lua | Perl | PHP | PowerShell |
+|------|--------------|------------|-----|-----|------|-----|------------|
 
-| Nim | Perl | PHP | PowerShell | PureScript | Python | Ruby | Rust | R | Scala | Shell | Swift |
-|-----|------|-----|------------|------------|--------|------|------|---|-------|-------|-------|
-
-| TypeScript |
-|------------|
+| PureScript | Python | Ruby | R | Scala | (Sh)ell | TypeScript |
+|------------|--------|------|---|-------|---------|------------|
 
 ## Notation / Markup Languages
-| CFML | Go | HCL | JSON | YML |
-|------|----|-----|------|-----|
+| CFML | CSS | HCL | HTML | JSON | YML |
+|------|-----|-----|------|------|-----|
 
 ## Assembly Languages
-| NASM |
-|------|
+| ARM | MIPS | NASM | x86 | 
+|-----|------|------|-----|
 
 ## Query Languages
 | EQL | SQL |
