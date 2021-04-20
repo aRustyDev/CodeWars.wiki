@@ -8,11 +8,14 @@ Welcome to the CodeWars wiki!
 |-----|------|-----|------|---|-------|-------|-------|
 
 # Scripting Languages
-| Clojure | CoffeeScript | Coq | CommonLisp | Elm | F# | Go | JavaScript | Kotlin | Lean | Lua | Nim |
-|---------|--------------|-----|------------|-----|----|----|------------|--------|------|-----|-----|
+| Clojure | CoffeeScript | Coq | CommonLisp | Elm | F# | Go | JavaScript | Kotlin | Lean | Lua |
+|---------|--------------|-----|------------|-----|----|----|------------|--------|------|-----|
 
-| Perl | PHP | PowerShell | PureScript | Python | Ruby | Rust | R | Scala | Shell | Swift | TypeScript |
-|------|-----|------------|------------|--------|------|------|---|-------|-------|-------|------------|
+| Nim | Perl | PHP | PowerShell | PureScript | Python | Ruby | Rust | R | Scala | Shell | Swift |
+|-----|------|-----|------------|------------|--------|------|------|---|-------|-------|-------|
+
+| TypeScript |
+|------------|
 
 # Notation / Markup Languages
 | CFML | Go | HCL | JSON | YML |
