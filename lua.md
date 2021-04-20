@@ -28,11 +28,11 @@ d , f = 5, 10;
 ### String manipulation  
 
 ### Operators  
-* [Arithmetic Operators](lua-operators)
-* Relational Operators
-* Logical Operators
-* Misc Operators
-* Operators Precedence in Lua
+* [Arithmetic Operators](lua-operators#arithmetic operators)
+* [Relational Operators](lua-operators#relational operators)
+* [Logical Operators](lua-operators#logical operators)
+* [Misc Operators](lua-operators#misc operators)
+* [Operators Precedence in Lua](lua-operators#operators precedence in lua)
 
 ### Syntax  
 
