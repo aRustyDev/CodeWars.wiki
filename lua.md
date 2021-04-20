@@ -32,6 +32,10 @@ d , f = 5, 10;
 ### Syntax  
 
 ### Data Structures
+* Tables
+* Iterators
+* Arrays
+* Strings
 
 ### Data Types
 | # |   Type   | Description                                                                                                                                                      |
@@ -44,6 +48,18 @@ d , f = 5, 10;
 | 6 | userdata | Represents arbitrary C data.                                                                                                                                     |
 | 7 |  thread  | Represents independent threads of <br>execution and it is used to implement <br>coroutines.                                                                      |
 | 8 |   table  | Represent ordinary arrays, symbol tables, <br>sets, records, graphs, trees, etc., <br>and implements associative arrays. <br>It can hold any value (except nil). |
+
+**Check Type**  
+```lua
+print(type("What is my type"))   --> string
+t = 10
+
+print(type(5.8*t))               --> number
+print(type(true))                --> boolean
+print(type(print))               --> function
+print(type(nil))                 --> nil
+print(type(type(ABC)))           --> string
+```
 
 #### Sources
 1. [Tutorials Point](https://www.tutorialspoint.com/lua)  
