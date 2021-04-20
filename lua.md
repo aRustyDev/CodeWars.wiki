@@ -15,3 +15,6 @@ In Lua, though we don't have variable data types, we have three types based on t
 ### Operators  
 
 ### Syntax  
+
+#### Sources
+1. [Tutorials Point](https://www.tutorialspoint.com/lua)  
