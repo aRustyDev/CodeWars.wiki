@@ -16,7 +16,7 @@ Welcome to the CodeWars wiki!
 |-----|--------|------|-------|-------|
 
 ## Scripting Languages
-| Bash | CoffeeScript | JavaScript | Ksh | Lua | Perl | PHP | PowerShell |
+| Bash | CoffeeScript | JavaScript | Ksh | [Lua](lua) | Perl | PHP | PowerShell |
 |------|--------------|------------|-----|-----|------|-----|------------|
 
 | PureScript | Python | Ruby | R | Scala | (Sh)ell | TypeScript |
