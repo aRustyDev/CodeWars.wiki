@@ -16,7 +16,7 @@ JavaScript
 JSON  
 Kotlin  
 Lean  
-Lua  
+[Lua](lua)  
 NASM  
 Nim  
 Perl  
