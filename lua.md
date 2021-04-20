@@ -6,7 +6,7 @@
 * Data Structures
 * Data Types
 
-### Variables
+## Variables
 In Lua, though we don't have variable data types, we have three types based on the scope of the variable.
 1. **Global Variables** − All variables are considered global unless explicitly declared as a local.
 2. **Local Variables** − When the type is specified as local for a variable then its scope is limited with the functions inside their scope.
@@ -25,24 +25,30 @@ local    a,c
 ```lua
 d , f = 5, 10; 
 ```
-### String manipulation  
+## String manipulation  
 
-### Operators  
-* [Arithmetic Operators](lua-operators#arithmetic-operators)
-* [Relational Operators](lua-operators#relational-operators)
-* [Logical Operators](lua-operators#logical-operators)
-* [Misc Operators](lua-operators#misc-operators)
-* [Operators Precedence in Lua](lua-operators#operators-precedence-in-lua)
+## Operators  
+#### [Arithmetic Operators](lua-operators#arithmetic-operators)
+`+, -, *, /, %, ^`
+#### [Relational Operators](lua-operators#relational-operators)
+`==, ~=, >, <, >=, <=`
+#### [Logical Operators](lua-operators#logical-operators)
+`'and', 'or', 'not'`
+#### [Misc Operators](lua-operators#misc-operators)
+`.. #`
+#### [Operators Precedence in Lua](lua-operators#operators-precedence-in-lua)
+Left -> Right : `*, /, %, +, -, <, >, <=, >=, ==, ~=, ==, ~=, 'and', 'or'`  
+Right -> Left : `'not', #, -, ..`
 
-### Syntax  
+## Syntax  
 
-### Data Structures
+## Data Structures
 * Tables
 * Iterators
 * Arrays
 * Strings
 
-### Data Types
+## Data Types
 | # |   Type   | Description                                                                                                                                                      |
 |:-:|:--------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1 |    nil   | Used to differentiate the value from <br>having some data or no(nil) data                                                                                        |
