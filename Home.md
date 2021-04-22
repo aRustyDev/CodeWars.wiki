@@ -9,7 +9,7 @@ Welcome to the CodeWars wiki!
 
 
 ## Compiled Languages
-| C | C++ | C# | Clojure | CommonLisp | Elm | F# | Go | Kotlin |
+| [C](c) | C++ | C# | Clojure | CommonLisp | Elm | F# | Go | Kotlin |
 |---|-----|----|---------|------------|-----|----|----|--------|
 
 | Nim | Python | Rust | Scala | Swift |
