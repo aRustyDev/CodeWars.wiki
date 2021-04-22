@@ -1,3 +1,4 @@
+[Home](https://github.com/aRustyDev/CodeWars/wiki)  
 BF  
 [C](c)  
 C#  
